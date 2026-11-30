@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the native b210 (from mweppc's release) to tools/mwccps2-native/mwccps2.
+"""Install the native b210 (from mwcc-decomp's release) to tools/mwccps2-native/mwccps2.
 
     python3 tools/get_native_mwcc.py [--archive FILE] [--force]
 
@@ -20,11 +20,11 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 DEST = REPO / "tools" / "mwccps2-native" / "mwccps2"
 
-RELEASE_URL = "https://github.com/sozud/mweppc/releases/download/mwccps2-v1.0.0"
+RELEASE_URL = "https://github.com/sozud/mwcc-decomp/releases/download/mwccps2-v1.0.2"
 SHA256 = {
-    "mwccps2-native64-linux-amd64.tar.gz": "c16e3b23999fee2be7374e487813534b8408c3b74b8cbe58559647d23a0ed476",
-    "mwccps2-native64-darwin-arm64.tar.gz": "4135deb8b88d634de43f2ce67ce15db99631e257d3315a299012d5675a0cb289",
-    "mwccps2-native64-darwin-amd64.tar.gz": "a00c0f6cf743bf7d27c532831948bffdbaad9624c094fbd878d1118cef264a2c",
+    "mwccps2-native64-linux-amd64.tar.gz": "134ee85c3070dbbfb7899b056d9e57028c0da7ab834f84cb55e0eca00dcf3aeb",
+    "mwccps2-native64-darwin-arm64.tar.gz": "82b64ba032ed4d2dbcaa4a4a9f0a58224c1a358dca6f79e04471f6de3a6f7a56",
+    "mwccps2-native64-darwin-amd64.tar.gz": "337fcf5d6275f7d1953dae30964e398c4bd93eb0564845779609885359e3d9fe",
 }
 
 

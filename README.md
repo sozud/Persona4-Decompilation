@@ -41,7 +41,7 @@ configuration to suit your machine.
 ### Native build 210 (optional)
 
 A native Linux/macOS build of b210, decompiled in
-[mweppc](https://github.com/sozud/mweppc), gives identical objects without wibo:
+[mwcc-decomp](https://github.com/sozud/mwcc-decomp), gives identical objects without wibo:
 
 ```sh
 python3 tools/get_native_mwcc.py
